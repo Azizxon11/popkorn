@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{CompanyName}} — {{Slogan}}</title>
+    <meta name="description" content="{{CompanyName}}: Veb, mobil, bulut/DevOps, kiberxavfsizlik va IT konsalting xizmatlari. Tezkor va ishonchli raqamli yechimlar.">
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="{{CompanyName}} — {{Slogan}}">
+    <meta property="og:description" content="Veb, mobil, bulut va xavfsizlik bo‘yicha to‘liq sikl xizmatlar.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/img/og-image.svg">
+    <meta property="og:locale" content="uz_UZ">
+
+    <!-- Bootstrap 5 & Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Custom styles -->
+    <link href="assets/css/styles.css" rel="stylesheet">
+  </head>
+  <body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80" tabindex="0">
+
+    <!-- Navbar -->
+    <nav id="mainNav" class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top py-2">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#home" aria-label="{{CompanyName}} bosh sahifa">
+          <img src="assets/img/logo.svg" width="28" height="28" alt="{{CompanyName}} logotip" class="me-1">
+          <span class="fw-bold">{{CompanyName}}</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Menyuni ochish">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="#home">Bosh sahifa</a></li>
+            <li class="nav-item dropdown dropdown-hover position-static">
+              <a class="nav-link dropdown-toggle" href="#services" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Xizmatlar</a>
+              <div class="dropdown-menu w-100 mt-0 border-0 shadow mega-dropdown" aria-labelledby="servicesDropdown">
+                <div class="container py-4">
+                  <div class="row g-4">
+                    <!-- Mega item -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                      <div class="d-flex align-items-start gap-3">
+                        <i class="bi bi-window fs-3 text-accent"></i>
+                        <div>
+                          <div class="fw-semibold">Veb-dasturlash</div>
+                          <p class="small text-secondary mb-2">Laravel, Node.js va zamonaviy frontend bilan tezkor va xavfsiz veb-yechimlar.</p>
+                          <button class="btn btn-sm btn-gradient" data-service-target="service-web">Batafsil</button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3">
+                      <div class="d-flex align-items-start gap-3">
+                        <i class="bi bi-phone fs-3 text-accent"></i>
+                        <div>
+                          <div class="fw-semibold">Mobil ilovalar</div>
+                          <p class="small text-secondary mb-2">Flutter/React Native asosida iOS/Android uchun tezkor MVP va prod app.</p>
+                          <button class="btn btn-sm btn-gradient" data-service-target="service-mobile">Batafsil</button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3">
+                      <div class="d-flex align-items-start gap-3">
+                        <i class="bi bi-palette fs-3 text-accent"></i>
+                        <div>
+                          <div class="fw-semibold">UI/UX dizayn</div>
+                          <p class="small text-secondary mb-2">Foydalanuvchi tadqiqi, wireframe, prototip va dizayn system.</p>
+                          <button class="btn btn-sm btn-gradient" data-service-target="service-uiux">Batafsil</button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3">
+                      <div class="d-flex align-items-start gap-3">
+                        <i class="bi bi-cloud-arrow-up fs-3 text-accent"></i>
+                        <div>
+                          <div class="fw-semibold">Bulut/DevOps</div>
+                          <p class="small text-secondary mb-2">Docker, CI/CD, AWS/GCP bilan barqaror va masshtablanuvchi infratuzilma.</p>
+                          <button class="btn btn-sm btn-gradient" data-service-target="service-cloud">Batafsil</button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3">
+                      <div class="d-flex align-items-start gap-3">
+                        <i class="bi bi-shield-lock fs-3 text-accent"></i>
+                        <div>
+                          <div class="fw-semibold">Kiberxavfsizlik</div>
+                          <p class="small text-secondary mb-2">Pentest, audit, monitoring va xavfsizlik siyosatlari.</p>
+                          <button class="btn btn-sm btn-gradient" data-service-target="service-security">Batafsil</button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3">
+                      <div class="d-flex align-items-start gap-3">
+                        <i class="bi bi-briefcase fs-3 text-accent"></i>
+                        <div>
+                          <div class="fw-semibold">IT konsalting</div>
+                          <p class="small text-secondary mb-2">Jarayonlarni raqamlashtirish, arxitektura va tex-stack tanlash.</p>
+                          <button class="btn btn-sm btn-gradient" data-service-target="service-consulting">Batafsil</button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3">
+                      <div class="d-flex align-items-start gap-3">
+                        <i class="bi bi-headset fs-3 text-accent"></i>
+                        <div>
+                          <div class="fw-semibold">Texnik qo‘llab-quvvatlash</div>
+                          <p class="small text-secondary mb-2">24/7 monitoring, SLA asosida xizmat ko‘rsatish.</p>
+                          <button class="btn btn-sm btn-gradient" data-service-target="service-support">Batafsil</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">Biz haqimizda</a></li>
+            <li class="nav-item"><a class="nav-link" href="#pricing">Narxlar</a></li>
+            <li class="nav-item"><a class="nav-link" href="#testimonials">Mijozlar fikri</a></li>
+            <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+            <li class="nav-item ms-lg-2">
+              <a class="btn btn-gradient px-3" href="#contact">Aloqa</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="home" class="hero vh-100 position-relative overflow-hidden">
+      <div class="hero-bg layer-1"></div>
+      <div class="hero-bg layer-2"></div>
+      <div class="hero-bg layer-3"></div>
+      <div class="container h-100 position-relative">
+        <div class="row h-100 align-items-center justify-content-center text-center text-lg-start">
+          <div class="col-12 col-lg-8">
+            <h1 class="display-5 fw-bold reveal">Raqamli yechimlaringiz uchun ishonchli IT hamkor</h1>
+            <p class="lead text-secondary mt-3 reveal">Veb, mobil, bulut va xavfsizlik bo‘yicha to‘liq sikl xizmatlar.</p>
+            <div class="d-flex gap-3 flex-wrap mt-4 reveal">
+              <a href="#contact" class="btn btn-gradient btn-lg">Bepul konsultatsiya</a>
+              <a href="#portfolio" class="btn btn-outline-dark btn-lg">Portfolio</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="scroll-indicator" aria-label="Pastga siljish" data-scroll-to="#services"><i class="bi bi-chevron-down"></i></button>
+    </header>
+
+    <!-- Services -->
+    <section id="services" class="section-padding bg-light-subtle">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold reveal">Xizmatlar</h2>
+          <p class="text-secondary reveal">{{Services}}</p>
+        </div>
+
+        <div class="row g-4" id="servicesGrid" role="tablist" aria-label="Xizmatlar ro‘yxati">
+          <!-- Service card -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card service-card h-100 reveal" id="service-web">
+              <div class="card-body">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                  <i class="bi bi-window text-accent fs-4"></i>
+                  <h5 class="card-title mb-0">Veb-dasturlash</h5>
+                </div>
+                <p class="card-text text-secondary">Tezkor va xavfsiz veb-yechimlar. SEO va yuqori yuklamaga mos.</p>
+                <button class="btn btn-link p-0" data-bs-toggle="collapse" data-bs-target="#collapse-web" aria-expanded="false" aria-controls="collapse-web">Batafsil</button>
+                <div id="collapse-web" class="collapse mt-3" data-bs-parent="#servicesGrid">
+                  <p>Laravel, Node.js, Vue/React asosida moslashuvchan arxitektura.</p>
+                  <ul class="mb-2">
+                    <li>SEO va Core Web Vitals optimizatsiyasi</li>
+                    <li>Ko‘p tilli va PWA qo‘llab-quvvatlash</li>
+                    <li>Test va CI/CD integratsiya</li>
+                  </ul>
+                  <div class="small text-secondary mb-2">Texnologiyalar: Laravel, Node.js, React, Vue, PostgreSQL</div>
+                  <a href="#contact" class="btn btn-sm btn-gradient">Tijorat taklifi so‘rash</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card service-card h-100 reveal" id="service-mobile">
+              <div class="card-body">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                  <i class="bi bi-phone text-accent fs-4"></i>
+                  <h5 class="card-title mb-0">Mobil ilovalar</h5>
+                </div>
+                <p class="card-text text-secondary">iOS/Android uchun tezkor MVP va prod darajadagi ilovalar.</p>
+                <button class="btn btn-link p-0" data-bs-toggle="collapse" data-bs-target="#collapse-mobile" aria-expanded="false" aria-controls="collapse-mobile">Batafsil</button>
+                <div id="collapse-mobile" class="collapse mt-3" data-bs-parent="#servicesGrid">
+                  <p>Flutter yoki React Native bilan yagona kod bazasi.</p>
+                  <ul class="mb-2">
+                    <li>Mahalliy modullar va push xabarnomalar</li>
+                    <li>Analytics va A/B testlar</li>
+                    <li>Do‘konlarga chiqarish (App Store/Google Play)</li>
+                  </ul>
+                  <div class="small text-secondary mb-2">Texnologiyalar: Flutter, React Native, Firebase</div>
+                  <a href="#contact" class="btn btn-sm btn-gradient">Tijorat taklifi so‘rash</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card service-card h-100 reveal" id="service-uiux">
+              <div class="card-body">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                  <i class="bi bi-palette text-accent fs-4"></i>
+                  <h5 class="card-title mb-0">UI/UX dizayn</h5>
+                </div>
+                <p class="card-text text-secondary">Foydalanuvchi markazli dizayn va testlangan prototiplar.</p>
+                <button class="btn btn-link p-0" data-bs-toggle="collapse" data-bs-target="#collapse-uiux" aria-expanded="false" aria-controls="collapse-uiux">Batafsil</button>
+                <div id="collapse-uiux" class="collapse mt-3" data-bs-parent="#servicesGrid">
+                  <p>Tadqiqotlardan boshlab dizayn systemgacha.</p>
+                  <ul class="mb-2">
+                    <li>User research va persona</li>
+                    <li>Wireframe va high-fidelity prototip</li>
+                    <li>Accessibility va komponent kutubxonasi</li>
+                  </ul>
+                  <div class="small text-secondary mb-2">Vositlar: Figma, FigJam, Zeplin</div>
+                  <a href="#contact" class="btn btn-sm btn-gradient">Tijorat taklifi so‘rash</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card service-card h-100 reveal" id="service-cloud">
+              <div class="card-body">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                  <i class="bi bi-cloud-arrow-up text-accent fs-4"></i>
+                  <h5 class="card-title mb-0">Bulut/DevOps</h5>
+                </div>
+                <p class="card-text text-secondary">Docker, CI/CD, AWS/GCP bilan barqaror infratuzilma.</p>
+                <button class="btn btn-link p-0" data-bs-toggle="collapse" data-bs-target="#collapse-cloud" aria-expanded="false" aria-controls="collapse-cloud">Batafsil</button>
+                <div id="collapse-cloud" class="collapse mt-3" data-bs-parent="#servicesGrid">
+                  <p>Auto-scale va observability bilan ishonchli tizimlar.</p>
+                  <ul class="mb-2">
+                    <li>Docker/Kubernetes orkestratsiya</li>
+                    <li>CI/CD va GitOps</li>
+                    <li>Monitoring va alerting</li>
+                  </ul>
+                  <div class="small text-secondary mb-2">Texnologiyalar: Docker, k8s, GitHub Actions, AWS/GCP</div>
+                  <a href="#contact" class="btn btn-sm btn-gradient">Tijorat taklifi so‘rash</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card service-card h-100 reveal" id="service-security">
+              <div class="card-body">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                  <i class="bi bi-shield-lock text-accent fs-4"></i>
+                  <h5 class="card-title mb-0">Kiberxavfsizlik</h5>
+                </div>
+                <p class="card-text text-secondary">Pentest, audit, monitoring va siyosatlar.</p>
+                <button class="btn btn-link p-0" data-bs-toggle="collapse" data-bs-target="#collapse-security" aria-expanded="false" aria-controls="collapse-security">Batafsil</button>
+                <div id="collapse-security" class="collapse mt-3" data-bs-parent="#servicesGrid">
+                  <p>Tizimlaringizni zaifliklardan himoya qilamiz.</p>
+                  <ul class="mb-2">
+                    <li>VAPT va kod auditi</li>
+                    <li>SIEM va SOC integratsiyasi</li>
+                    <li>Policy va awareness treninglar</li>
+                  </ul>
+                  <div class="small text-secondary mb-2">Vositlar: OWASP ZAP, Burp, Wazuh</div>
+                  <a href="#contact" class="btn btn-sm btn-gradient">Tijorat taklifi so‘rash</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card service-card h-100 reveal" id="service-consulting">
+              <div class="card-body">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                  <i class="bi bi-briefcase text-accent fs-4"></i>
+                  <h5 class="card-title mb-0">IT konsalting</h5>
+                </div>
+                <p class="card-text text-secondary">Biznes uchun to‘g‘ri texnologik yo‘l xaritasi.</p>
+                <button class="btn btn-link p-0" data-bs-toggle="collapse" data-bs-target="#collapse-consulting" aria-expanded="false" aria-controls="collapse-consulting">Batafsil</button>
+                <div id="collapse-consulting" class="collapse mt-3" data-bs-parent="#servicesGrid">
+                  <p>Strategiya va arxitekturani birga aniqlaymiz.</p>
+                  <ul class="mb-2">
+                    <li>Audit va GAP tahlil</li>
+                    <li>Stack tanlash va migratsiya</li>
+                    <li>Roadmap va KPIlar</li>
+                  </ul>
+                  <div class="small text-secondary mb-2">Yo‘nalishlar: ERP, CRM, eCommerce</div>
+                  <a href="#contact" class="btn btn-sm btn-gradient">Tijorat taklifi so‘rash</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card service-card h-100 reveal" id="service-support">
+              <div class="card-body">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                  <i class="bi bi-headset text-accent fs-4"></i>
+                  <h5 class="card-title mb-0">Texnik qo‘llab-quvvatlash</h5>
+                </div>
+                <p class="card-text text-secondary">24/7 monitoring, SLA asosida xizmat.</p>
+                <button class="btn btn-link p-0" data-bs-toggle="collapse" data-bs-target="#collapse-support" aria-expanded="false" aria-controls="collapse-support">Batafsil</button>
+                <div id="collapse-support" class="collapse mt-3" data-bs-parent="#servicesGrid">
+                  <p>Infratuzilma va dasturlar barqarorligi ta’minlanadi.</p>
+                  <ul class="mb-2">
+                    <li>Proaktiv monitoring</li>
+                    <li>Zudlik bilan muammo hal qilish</li>
+                    <li>Hisobot va SLA nazorati</li>
+                  </ul>
+                  <div class="small text-secondary mb-2">Vositalar: Grafana, Prometheus, Sentry</div>
+                  <a href="#contact" class="btn btn-sm btn-gradient">Tijorat taklifi so‘rash</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="section-padding">
+      <div class="container">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+          <h2 class="fw-bold m-0 reveal">Portfolio</h2>
+          <div class="btn-group" role="group" aria-label="Portfolio filtrlash">
+            <button class="btn btn-outline-dark active" data-filter="all">Hammasi</button>
+            <button class="btn btn-outline-dark" data-filter="web">Veb</button>
+            <button class="btn btn-outline-dark" data-filter="mobile">Mobil</button>
+            <button class="btn btn-outline-dark" data-filter="uiux">UI/UX</button>
+            <button class="btn btn-outline-dark" data-filter="other">Boshqa</button>
+          </div>
+        </div>
+        <div class="row g-4" id="portfolioGrid">
+          <!-- Item -->
+          <div class="col-12 col-md-6 col-lg-4 portfolio-item reveal" data-category="web">
+            <div class="card h-100 shadow-sm hover-lift">
+              <img class="card-img-top" src="assets/img/portfolio-1.svg" alt="Veb loyiha skrinshoti" loading="lazy" data-large="assets/img/portfolio-1.svg">
+              <div class="card-body">
+                <h5 class="card-title">eCommerce Platforma</h5>
+                <p class="card-text text-secondary">Tez va xavfsiz onlayn do‘kon.</p>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="badge text-bg-light">Laravel</span>
+                  <span class="badge text-bg-light">Vue</span>
+                  <span class="badge text-bg-light">PostgreSQL</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 portfolio-item reveal" data-category="mobile">
+            <div class="card h-100 shadow-sm hover-lift">
+              <img class="card-img-top" src="assets/img/portfolio-2.svg" alt="Mobil loyiha skrinshoti" loading="lazy" data-large="assets/img/portfolio-2.svg">
+              <div class="card-body">
+                <h5 class="card-title">Delivery ilova</h5>
+                <p class="card-text text-secondary">Real-vaqt kuzatuv va to‘lov integratsiyasi.</p>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="badge text-bg-light">Flutter</span>
+                  <span class="badge text-bg-light">Firebase</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 portfolio-item reveal" data-category="uiux">
+            <div class="card h-100 shadow-sm hover-lift">
+              <img class="card-img-top" src="assets/img/portfolio-3.svg" alt="UI/UX loyiha skrinshoti" loading="lazy" data-large="assets/img/portfolio-3.svg">
+              <div class="card-body">
+                <h5 class="card-title">SaaS Dashboard</h5>
+                <p class="card-text text-secondary">Ma’lumotga asoslangan interfeys.</p>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="badge text-bg-light">Figma</span>
+                  <span class="badge text-bg-light">Design System</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section-padding bg-light-subtle">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-12 col-lg-6">
+            <h2 class="fw-bold mb-3 reveal">Biz haqimizda</h2>
+            <p class="text-secondary reveal">Missiyamiz — biznesingizni raqamli transformatsiya orqali tezroq o‘sishga undash. Qiymatlarimiz: sifat, shaffoflik, xavfsizlik va mijozlar muvaffaqiyati.</p>
+            <div class="row text-center mt-4">
+              <div class="col-4">
+                <div class="stat" data-target="120">0</div>
+                <div class="small text-secondary">Yakunlangan loyiha</div>
+              </div>
+              <div class="col-4">
+                <div class="stat" data-target="60">0</div>
+                <div class="small text-secondary">Mamnun mijoz</div>
+              </div>
+              <div class="col-4">
+                <div class="stat" data-target="8">0</div>
+                <div class="small text-secondary">Yillik tajriba</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <div class="row g-4">
+              <div class="col-6">
+                <div class="card shadow-sm reveal">
+                  <img src="assets/img/team-1.svg" class="card-img-top" alt="Jamoa a’zosi" loading="lazy">
+                  <div class="card-body">
+                    <h6 class="mb-1">Ali Karimov</h6>
+                    <div class="small text-secondary">Tech Lead</div>
+                    <div class="mt-2 d-flex gap-2">
+                      <a href="#" class="text-decoration-none" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                      <a href="#" class="text-decoration-none" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="card shadow-sm reveal">
+                  <img src="assets/img/team-2.svg" class="card-img-top" alt="Jamoa a’zosi" loading="lazy">
+                  <div class="card-body">
+                    <h6 class="mb-1">Malika Sodiqova</h6>
+                    <div class="small text-secondary">Product Designer</div>
+                    <div class="mt-2 d-flex gap-2">
+                      <a href="#" class="text-decoration-none" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                      <a href="#" class="text-decoration-none" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section-padding">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold reveal">Narxlar</h2>
+          <p class="text-secondary reveal">Loyihangiz hajmiga mos paketni tanlang.</p>
+        </div>
+        <div class="row g-4 align-items-stretch">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card pricing-card h-100 text-center reveal">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Starter</h5>
+                <div class="display-6 fw-bold mb-2">$999</div>
+                <ul class="list-unstyled flex-grow-1">
+                  <li>1 sahifali landing</li>
+                  <li>Asosiy SEO</li>
+                  <li>1 oy qo‘llab-quvvatlash</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline-dark mt-auto">Buyurtma berish</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card pricing-card featured h-100 text-center reveal">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Growth</h5>
+                <div class="display-6 fw-bold mb-2">$2,499</div>
+                <ul class="list-unstyled flex-grow-1">
+                  <li>Ko‘p sahifali sayt</li>
+                  <li>Performance optimizatsiya</li>
+                  <li>3 oy qo‘llab-quvvatlash</li>
+                </ul>
+                <a href="#contact" class="btn btn-gradient mt-auto">Buyurtma berish</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card pricing-card h-100 text-center reveal">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Enterprise</h5>
+                <div class="display-6 fw-bold mb-2">$5,999+</div>
+                <ul class="list-unstyled flex-grow-1">
+                  <li>Murakkab tizimlar</li>
+                  <li>DevOps va xavfsizlik</li>
+                  <li>6 oy qo‘llab-quvvatlash</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline-dark mt-auto">Buyurtma berish</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section-padding bg-light-subtle">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold reveal">Mijozlar fikri</h2>
+          <p class="text-secondary reveal">Bizga ishonch bildirgan hamkorlarimizdan iqtiboslar.</p>
+        </div>
+        <div id="testimonialsCarousel" class="carousel slide carousel-fade reveal" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="card shadow-sm mx-auto" style="max-width:720px;">
+                <div class="card-body">
+                  <div class="d-flex align-items-center gap-3">
+                    <img src="assets/img/avatar-1.svg" width="56" height="56" class="rounded-circle" alt="Mijoz avatari" loading="lazy">
+                    <div>
+                      <div class="fw-semibold">Dilshod R.</div>
+                      <div class="small text-secondary">Acme LLC</div>
+                      <div class="text-warning" aria-label="5 yulduz">★★★★★</div>
+                    </div>
+                  </div>
+                  <p class="mt-3 mb-0">“{{CompanyName}} jamoasi qisqa muddatda yuqori sifatli yechim taqdim etdi.”</p>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="card shadow-sm mx-auto" style="max-width:720px;">
+                <div class="card-body">
+                  <div class="d-flex align-items-center gap-3">
+                    <img src="assets/img/avatar-2.svg" width="56" height="56" class="rounded-circle" alt="Mijoz avatari" loading="lazy">
+                    <div>
+                      <div class="fw-semibold">Saida M.</div>
+                      <div class="small text-secondary">Beta Group</div>
+                      <div class="text-warning" aria-label="5 yulduz">★★★★★</div>
+                    </div>
+                  </div>
+                  <p class="mt-3 mb-0">“Kommunikatsiya a’lo, natija esa kutganimizdan yuqori bo‘ldi.”</p>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="card shadow-sm mx-auto" style="max-width:720px;">
+                <div class="card-body">
+                  <div class="d-flex align-items-center gap-3">
+                    <img src="assets/img/avatar-3.svg" width="56" height="56" class="rounded-circle" alt="Mijoz avatari" loading="lazy">
+                    <div>
+                      <div class="fw-semibold">Bexruz Q.</div>
+                      <div class="small text-secondary">Gamma Tech</div>
+                      <div class="text-warning" aria-label="5 yulduz">★★★★★</div>
+                    </div>
+                  </div>
+                  <p class="mt-3 mb-0">“Barqaror infratuzilma va kuchli xavfsizlik bilan yondashildi.”</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev" aria-label="Oldingi">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next" aria-label="Keyingi">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog" class="section-padding">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold reveal">Blog</h2>
+          <p class="text-secondary reveal">So‘nggi yangiliklar va maqolalar.</p>
+        </div>
+        <div class="row g-4">
+          <article class="col-12 col-md-6 col-lg-4 reveal">
+            <div class="card h-100 shadow-sm hover-lift">
+              <img src="assets/img/blog-1.svg" class="card-img-top" alt="Maqola rasmi" loading="lazy">
+              <div class="card-body">
+                <div class="small text-secondary">2025-01-01 • DevOps</div>
+                <h5 class="card-title">CI/CD amaliyoti</h5>
+                <p class="card-text text-secondary">Jarayonlarni avtomatlashtirish orqali tezroq release.</p>
+                <a href="#" class="stretched-link">Ko‘proq o‘qish</a>
+              </div>
+            </div>
+          </article>
+          <article class="col-12 col-md-6 col-lg-4 reveal">
+            <div class="card h-100 shadow-sm hover-lift">
+              <img src="assets/img/blog-2.svg" class="card-img-top" alt="Maqola rasmi" loading="lazy">
+              <div class="card-body">
+                <div class="small text-secondary">2025-01-08 • Security</div>
+                <h5 class="card-title">OWASP 2025</h5>
+                <p class="card-text text-secondary">Veb xavfsizlikdagi dolzarb zaifliklar.</p>
+                <a href="#" class="stretched-link">Ko‘proq o‘qish</a>
+              </div>
+            </div>
+          </article>
+          <article class="col-12 col-md-6 col-lg-4 reveal">
+            <div class="card h-100 shadow-sm hover-lift">
+              <img src="assets/img/blog-3.svg" class="card-img-top" alt="Maqola rasmi" loading="lazy">
+              <div class="card-body">
+                <div class="small text-secondary">2025-01-15 • Design</div>
+                <h5 class="card-title">Design system</h5>
+                <p class="card-text text-secondary">Uyg‘un va masshtablanuvchi UI komponentlar.</p>
+                <a href="#" class="stretched-link">Ko‘proq o‘qish</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section-padding bg-light-subtle">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-12 col-lg-6">
+            <h2 class="fw-bold mb-3 reveal">Aloqa</h2>
+            <p class="text-secondary reveal">Savollar bormi? Biz bilan bog‘laning — 24 soat ichida javob beramiz.</p>
+
+            <form id="contactForm" novalidate class="needs-validation reveal" autocomplete="on">
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label for="name" class="form-label">Ism</label>
+                  <input type="text" class="form-control" id="name" name="name" required aria-required="true"/>
+                  <div class="invalid-feedback">Ismni kiriting.</div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="phone" class="form-label">Telefon</label>
+                  <input type="tel" class="form-control" id="phone" name="phone" pattern="^[0-9+()\-\s]{7,}$" required aria-required="true"/>
+                  <div class="invalid-feedback">To‘g‘ri telefon raqami kiriting.</div>
+                </div>
+                <div class="col-12">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="email" name="email" required aria-required="true"/>
+                  <div class="invalid-feedback">Email manzilni kiriting.</div>
+                </div>
+                <div class="col-12">
+                  <label for="service" class="form-label">Xizmat tanlang</label>
+                  <select id="service" name="service" class="form-select" required aria-required="true">
+                    <option value="" selected disabled>Tanlang...</option>
+                    <option>Veb-dasturlash</option>
+                    <option>Mobil ilovalar</option>
+                    <option>UI/UX dizayn</option>
+                    <option>Bulut/DevOps</option>
+                    <option>Kiberxavfsizlik</option>
+                    <option>IT konsalting</option>
+                    <option>Texnik qo‘llab-quvvatlash</option>
+                  </select>
+                  <div class="invalid-feedback">Xizmatni tanlang.</div>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Xabar</label>
+                  <textarea id="message" name="message" class="form-control" rows="4" required aria-required="true"></textarea>
+                  <div class="invalid-feedback">Xabar matnini kiriting.</div>
+                </div>
+                <div class="col-12">
+                  <div id="recaptcha-placeholder" class="border rounded p-3 text-secondary small">reCAPTCHA uchun joy (placeholder)</div>
+                </div>
+                <div class="col-12 d-grid d-sm-flex gap-3">
+                  <button type="submit" class="btn btn-gradient">Yuborish</button>
+                  <div id="formAlert" class="alert alert-success d-none mb-0 flex-grow-1" role="alert" aria-live="polite">
+                    Xabar yuborildi! Tez orada siz bilan bog‘lanamiz.
+                  </div>
+                </div>
+              </div>
+            </form>
+
+          </div>
+          <div class="col-12 col-lg-6 reveal">
+            <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm mb-3">
+              <iframe src="https://maps.google.com/maps?q=Tashkent&t=&z=13&ie=UTF8&iwloc=&output=embed" title="Lokatsiya xaritasi" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <ul class="list-unstyled">
+              <li class="mb-2"><i class="bi bi-geo-alt text-accent me-2"></i> <strong>Manzil:</strong> {{Address}}</li>
+              <li class="mb-2"><i class="bi bi-telephone text-accent me-2"></i> <strong>Telefon:</strong> <a href="tel:{{Phone}}">{{Phone}}</a></li>
+              <li class="mb-2"><i class="bi bi-envelope text-accent me-2"></i> <strong>Email:</strong> <a href="mailto:{{Email}}">{{Email}}</a></li>
+              <li class="mb-2"><i class="bi bi-clock text-accent me-2"></i> <strong>Ish vaqti:</strong> Du–Ju 9:00–18:00</li>
+              <li class="mb-2"><i class="bi bi-telegram text-accent me-2"></i> <a href="#">Telegram</a> • <i class="bi bi-whatsapp text-accent ms-2 me-2"></i> <a href="#">WhatsApp</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 border-top">
+      <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3">
+        <div class="small">© <span id="year"></span> {{CompanyName}}. Barcha huquqlar himoyalangan.</div>
+        <div class="d-flex gap-3">
+          <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="#" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="backToTop" class="back-to-top" aria-label="Yuqoriga qaytish"><i class="bi bi-chevron-up"></i></button>
+
+    <!-- Portfolio Lightbox Modal -->
+    <div class="modal fade" id="lightboxModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Loyiha skrinshoti</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Yopish"></button>
+          </div>
+          <div class="modal-body">
+            <img id="lightboxImage" src="" class="img-fluid rounded" alt="Portfolio rasm" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+    <script src="assets/js/main.js" defer></script>
+  </body>
+  </html>
+
